@@ -32,8 +32,8 @@ import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import moe.rukamori.archivetune.core.common.math.lerp
-import moe.rukamori.archivetune.core.common.math.lerp3
+import re.muwmix.yuma.core.common.math.lerp
+import re.muwmix.yuma.core.common.math.lerp3
 import moe.rukamori.archivetune.ui.utils.resize
 
 
