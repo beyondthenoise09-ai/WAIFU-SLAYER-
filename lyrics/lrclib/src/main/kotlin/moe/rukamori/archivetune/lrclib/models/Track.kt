@@ -114,4 +114,4 @@ private fun calculateSimilarity(
 private fun levenshteinDistance(
     str1: String,
     str2: String,
-): Int = moe.rukamori.archivetune.core.common.math.levenshteinDistance(str1, str2)
+): Int = re.muwmix.yuma.core.common.math.levenshteinDistance(str1, str2)
