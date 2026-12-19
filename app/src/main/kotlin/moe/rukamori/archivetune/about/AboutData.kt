@@ -30,13 +30,13 @@ internal fun buildAboutUiModel(
     versionName = BuildConfig.VERSION_NAME,
     buildHash = currentBuildHash,
     buildVariant = if (BuildConfig.DEBUG) "DEBUG" else BuildConfig.ARCHITECTURE.uppercase(),
-    primaryLinks = AboutLinkCollection.empty(),
+    primaryLinks = AboutLinkCollection.of(),
     leadDeveloper = TeamMember(
         avatarUrl = "",
         name = "Chandan Nayak",
         positionResId = R.string.about_developer_message,
         profileUrl = "",
-        links = AboutLinkCollection.empty(),
+        links = AboutLinkCollection.of(),
     ),
     collaborators = TeamMemberCollection.of(
         TeamMember(
